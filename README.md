@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/space-banner.svg" width="100%" alt="Ibrahim Hamrouni | Into the digital frontier">
+  <img src="assets/space-banner.svg" width="100%" alt="Ibrahim Hamrouni | AI Engineering Student at ESPRIT">
   <p>
-    <code>WEB WORLDS</code> &nbsp; <code>DESKTOP SYSTEMS</code> &nbsp; <code>CONNECTED IDEAS</code>
+    <code>AI ENGINEERING</code> &nbsp; <code>SOFTWARE ENGINEERING</code> &nbsp; <code>ESPRIT · TUNISIA</code>
   </p>
   <p>
     <a href="https://github.com/Hamrouni-Ibrahim?tab=repositories">◈ EXPLORE MY REPOSITORIES ◈</a>
@@ -12,7 +12,9 @@
 
 ## ✦ About Me // Signal received
 
-I build things with computer. I enjoy turning ideas into usable software—from web platforms and desktop tools to projects connected with real-world workflows.
+I'm Ibrahim Hamrouni, a Software Engineering student at **ESPRIT, Tunisia**, specializing in Artificial Intelligence.
+
+Passionate about building software, exploring AI, and turning ideas into real-world applications.
 
 ## ⌘ Tech Stack // Tools in my projects
 
@@ -66,9 +68,9 @@ I build things with computer. I enjoy turning ideas into usable software—from 
 
 ## ✧ Currently Exploring // Next missions
 
-- Building end-to-end web apps and APIs
-- Designing useful desktop and management tools
-- Connecting software with real-world systems, from ports to e-mobility
+- Artificial Intelligence &amp; Machine Learning
+
+Always learning, building projects, and looking for opportunities to grow as a developer.
 
 ## 📡 GitHub Activity // Signal strength
 
