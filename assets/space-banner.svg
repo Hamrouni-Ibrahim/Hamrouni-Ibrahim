@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Ibrahim Hamrouni - pixel space</title>
+<desc id="desc">A purple pixel-art space banner with a planet and the words I build things with computers.</desc>
+<defs>
+  <linearGradient id="space" x2="0" y2="1"><stop stop-color="#100b2b"/><stop offset="1" stop-color="#24134b"/></linearGradient>
+  <linearGradient id="planet" x2="1" y2="1"><stop stop-color="#ff9cda"/><stop offset="1" stop-color="#8e5cff"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#space)"/>
+<rect x="12" y="12" width="1176" height="296" rx="12" fill="none" stroke="#a987ff" stroke-width="3"/>
+<g fill="#f5efff">
+  <rect x="62" y="58" width="4" height="4"/><rect x="118" y="104" width="5" height="5"/><rect x="205" y="42" width="4" height="4"/><rect x="284" y="82" width="5" height="5"/>
+  <rect x="364" y="53" width="4" height="4"/><rect x="478" y="102" width="5" height="5"/><rect x="558" y="38" width="4" height="4"/><rect x="645" y="82" width="5" height="5"/>
+  <rect x="755" y="52" width="4" height="4"/><rect x="823" y="108" width="5" height="5"/><rect x="1090" y="60" width="4" height="4"/><rect x="1134" y="112" width="5" height="5"/>
+</g>
+<g fill="#9f7bff"><rect x="153" y="56" width="4" height="22"/><rect x="144" y="65" width="22" height="4"/><rect x="713" y="42" width="4" height="22"/><rect x="704" y="51" width="22" height="4"/><rect x="1080" y="175" width="4" height="20"/><rect x="1072" y="183" width="20" height="4"/></g>
+<g shape-rendering="crispEdges">
+  <rect x="905" y="105" width="18" height="18" fill="#51328e"/><rect x="923" y="87" width="18" height="18" fill="#7146b6"/><rect x="941" y="69" width="18" height="18" fill="#a866d4"/><rect x="959" y="60" width="54" height="18" fill="url(#planet)"/><rect x="1013" y="69" width="36" height="18" fill="#ffb7dc"/><rect x="1049" y="87" width="18" height="18" fill="#ffb7dc"/>
+  <rect x="887" y="123" width="18" height="54" fill="#7146b6"/><rect x="905" y="105" width="162" height="108" fill="url(#planet)"/><rect x="923" y="213" width="126" height="18" fill="#9c62d7"/><rect x="941" y="231" width="90" height="18" fill="#7146b6"/><rect x="959" y="249" width="54" height="18" fill="#51328e"/>
+  <rect x="923" y="123" width="36" height="18" fill="#ffd0e7"/><rect x="995" y="141" width="18" height="18" fill="#cf7be0"/><rect x="1049" y="159" width="18" height="36" fill="#cc8eff"/><rect x="959" y="195" width="18" height="18" fill="#ffbd79"/>
+</g>
+<path d="M35 270H1165M100 286H1100M230 270v26m90-26v26m90-26v26m90-26v26m90-26v26m90-26v26m90-26v26m90-26v26" stroke="#8060d0" stroke-opacity=".55" stroke-width="2"/>
+<text x="92" y="145" fill="#c8a8ff" font-family="monospace" font-size="19" letter-spacing="3">&gt;&gt; HELLO, WORLD</text>
+<text x="88" y="205" fill="#f6efff" font-family="monospace" font-size="43" font-weight="700" letter-spacing="2">IBRAHIM HAMROUNI</text>
+<text x="94" y="242" fill="#78e5ff" font-family="monospace" font-size="17" letter-spacing="4">I BUILD THINGS WITH COMPUTERS</text>
+</svg>
