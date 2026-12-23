@@ -1,6 +1,6 @@
 <div align="center">
-    <img src="https://raw.githubusercontent.com/Hamrouni-Ibrahim/Hamrouni-Ibrahim/fc315848697ac6f381b53568e24fd2e24b6b23e8/assets/space-banner.svg" width="100%" alt="Ibrahim Hamrouni | AI Engineering Student at ESPRIT">
-  <p>
+<img src="https://raw.githubusercontent.com/Hamrouni-Ibrahim/Hamrouni-Ibrahim/f23219e7696c85073b0f6f5047bb9ef8212b42de/assets/space-banner.svg" width="100%" alt="Ibrahim Hamrouni | AI Engineering Student at ESPRIT">
+    <p>
     <code>AI ENGINEERING</code> &nbsp; <code>SOFTWARE ENGINEERING</code> &nbsp; <code>ESPRIT · TUNISIA</code>
   </p>
   <p>
