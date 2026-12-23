@@ -73,8 +73,12 @@ I build things with computers. I enjoy turning ideas into usable software—from
 ## 📡 GitHub Activity // Signal strength
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/8b5cf6/Hamrouni-Ibrahim" width="100%" alt="GitHub contribution activity graph">
-  <sub>Live public contribution map · detailed GitHub contribution grid below</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hamrouni-Ibrahim/Hamrouni-Ibrahim/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hamrouni-Ibrahim/Hamrouni-Ibrahim/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Hamrouni-Ibrahim/Hamrouni-Ibrahim/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution grid snake collecting GitHub contribution squares">
+  </picture>
+  <sub>Contribution signal refreshed daily · theme-aware, neon-lit, and alive</sub>
 </div>
 
 ---
