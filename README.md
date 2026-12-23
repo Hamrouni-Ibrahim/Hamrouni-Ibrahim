@@ -12,7 +12,7 @@
 
 ## ✦ About Me // Signal received
 
-I build things with computers. I enjoy turning ideas into usable software—from web platforms and desktop tools to projects connected with real-world workflows.
+I build things with computer. I enjoy turning ideas into usable software—from web platforms and desktop tools to projects connected with real-world workflows.
 
 ## ⌘ Tech Stack // Tools in my projects
 
