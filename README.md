@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Hamrouni-Ibrahim/Hamrouni-Ibrahim/85066463f540b417c209534b3988bbd01474f932/assets/space-banner.svg" width="100%" alt="Ibrahim Hamrouni | AI Engineering Student at ESPRIT">
+<img src="assets/space-banner.svg" width="100%" alt="Ibrahim Hamrouni | AI Engineering Student at ESPRIT">
     <p>
     <code>AI ENGINEERING</code> &nbsp; <code>SOFTWARE ENGINEERING</code> &nbsp; <code>ESPRIT · TUNISIA</code>
   </p>
