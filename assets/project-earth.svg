@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="Pixel Earth with a rocket and asteroid">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d25"/><stop offset="1" stop-color="#13244a"/></linearGradient></defs>
+<rect width="800" height="240" fill="url(#bg)"/><rect x="8" y="8" width="784" height="224" rx="10" fill="none" stroke="#f8c65a" stroke-width="3"/>
+<g fill="#f5efff"><rect x="70" y="60" width="4" height="4"/><rect x="190" y="180" width="5" height="5"/><rect x="262" y="48" width="4" height="4"/><rect x="590" y="174" width="4" height="4"/><rect x="730" y="54" width="5" height="5"/></g>
+<g shape-rendering="crispEdges">
+<path fill="#3b82f6" d="M364 60h72v12h24v12h12v24h12v48h-12v24h-12v12h-24v12h-72v-12h-24v-12h-12v-24h-12v-48h12V84h12V72h24z"/>
+<path fill="#63d68a" d="M364 84h48v12h-12v24h-24v12h-36v-24h12V96h12zM424 132h36v24h-12v24h-24z"/>
+<path fill="#8d78ff" d="M580 72h48v12h12v36h-24v12h-36v-12h-12V84h12z"/><path fill="#ff6fcf" d="M640 60h12v12h-12zM664 48h12v12h-12z"/>
+<path fill="#f5efff" d="M168 96h24v12h12v48h-48v-48h12z"/><path fill="#52eaff" d="M174 114h12v12h-12z"/><path fill="#ff6fcf" d="M144 144h12v24h-12zM204 144h12v24h-12z"/><path fill="#f8c65a" d="M168 156h24v24h-24z"/>
+</g>
+<text x="34" y="31" fill="#f8c65a" font-family="monospace" font-size="12" letter-spacing="3">SECTOR 05 // DEFEND EARTH</text>
+</svg>

@@ -64,6 +64,15 @@ Passionate about building software, exploring AI, and turning ideas into real-wo
       <a href="https://github.com/Hamrouni-Ibrahim/projet_applicationWeb_charging-car-station"><img src="https://img.shields.io/badge/OPEN_PROJECT-A9E66E?style=for-the-badge&logo=github&logoColor=black" alt="Open Charging Station repository"></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-earth.svg" width="100%" alt="Pixel Earth with a rocket and asteroid">
+      <h3>05 / Earth's Last Hope</h3>
+      <p>A game project built in C with SDL, featuring menus, sound and a high-score screen.</p>
+      <p><code>C</code> <code>SDL</code></p>
+      <a href="https://github.com/Hamrouni-Ibrahim/earth-s-last-hope"><img src="https://img.shields.io/badge/OPEN_PROJECT-F8C65A?style=for-the-badge&logo=github&logoColor=black" alt="Open Earth's Last Hope repository"></a>
+    </td>
+  </tr>
 </table>
 
 ## ✧ Currently Exploring // Next missions
