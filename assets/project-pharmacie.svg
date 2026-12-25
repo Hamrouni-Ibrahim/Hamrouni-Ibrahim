@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="Pixel pharmacy with a glowing cross, capsule and heartbeat">
+<style>
+.stars rect{animation:tw 2.4s ease-in-out infinite}.stars rect:nth-child(2n){animation-delay:-1.2s}
+.pulse{animation:tw 2s ease-in-out infinite}.bob{animation:bob 3s ease-in-out infinite}.float{animation:bob 4s ease-in-out -2s infinite}
+.beat{stroke-dasharray:60 14;animation:flow 1.6s linear infinite}
+@keyframes tw{50%{opacity:.25}}@keyframes bob{50%{transform:translateY(-7px)}}@keyframes flow{to{stroke-dashoffset:-148}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d25"/><stop offset="1" stop-color="#0f3a34"/></linearGradient></defs>
+<rect width="800" height="240" fill="url(#bg)"/><rect x="8" y="8" width="784" height="224" rx="10" fill="none" stroke="#4ade9a" stroke-width="3"/>
+<g class="stars" fill="#f5efff"><rect x="80" y="56" width="4" height="4"/><rect x="250" y="46" width="5" height="5"/><rect x="300" y="150" width="4" height="4"/><rect x="540" y="52" width="4" height="4"/><rect x="724" y="110" width="5" height="5"/></g>
+<g shape-rendering="crispEdges">
+<g class="pulse"><path fill="#4ade9a" d="M376 54h48v36h36v48h-36v36h-48v-36h-36V90h36z"/><path fill="#d9ffec" d="M388 90h24v12h12v24h-12v12h-24v-12h-12v-24h12z"/></g>
+<g class="bob"><path fill="#ff6fcf" d="M148 84h48v12h12v36h-72V96h12z"/><path fill="#f5efff" d="M136 132h72v36h-12v12h-48v-12h-12z"/></g>
+<g class="float"><rect x="600" y="100" width="72" height="84" fill="#8d78ff"/><rect x="612" y="84" width="48" height="16" fill="#f8c65a"/><rect x="612" y="122" width="48" height="36" fill="#f5efff"/><path fill="#4ade9a" d="M630 128h12v6h6v12h-6v6h-12v-6h-6v-12h6z"/></g>
+</g>
+<path class="beat" d="M20 205H250l16-18 18 36 20-48 18 30h458" fill="none" stroke="#52eaff" stroke-width="3"/>
+<text x="34" y="31" fill="#4ade9a" font-family="monospace" font-size="12" letter-spacing="3">SECTOR 06 // PHARMACY CARE</text>
+</svg>

@@ -72,6 +72,13 @@ Passionate about building software, exploring AI, and turning ideas into real-wo
       <p><code>C</code> <code>SDL</code></p>
       <a href="https://github.com/Hamrouni-Ibrahim/earth-s-last-hope"><img src="https://img.shields.io/badge/OPEN_PROJECT-F8C65A?style=for-the-badge&logo=github&logoColor=black" alt="Open Earth's Last Hope repository"></a>
     </td>
+    <td width="50%" valign="top">
+      <img src="assets/project-pharmacie.svg" width="100%" alt="Pixel pharmacy with a glowing cross, capsule and heartbeat">
+      <h3>06 / DevPulse Pharmacie</h3>
+      <p>A team-built web app to manage a pharmacy: products, stock, sales, suppliers, employees and clients.</p>
+      <p><code>Python</code> <code>Django</code> <code>SQLite</code></p>
+      <a href="https://github.com/Hamrouni-Ibrahim/devpulse-pharmacie"><img src="https://img.shields.io/badge/OPEN_PROJECT-4ADE9A?style=for-the-badge&logo=github&logoColor=black" alt="Open DevPulse Pharmacie repository"></a>
+    </td>
   </tr>
 </table>
 
