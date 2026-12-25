@@ -45,7 +45,7 @@ Passionate about building software, exploring AI, and turning ideas into real-wo
       <h3>02 / Smart Fishing Port</h3>
       <p>A desktop app designed to help manage the operations of a fishing port.</p>
       <p><code>Qt 6</code> <code>Oracle Database</code></p>
-      <a href="https://github.com/Hamrouni-Ibrahim/projet_application_desktop_smart_port."><img src="https://img.shields.io/badge/OPEN_PROJECT-52EAFF?style=for-the-badge&logo=github&logoColor=black" alt="Open Smart Fishing Port repository"></a>
+      <a href="https://github.com/ProjetC-2A5/2a15-smart-fishing-port-management"><img src="https://img.shields.io/badge/OPEN_PROJECT-52EAFF?style=for-the-badge&logo=github&logoColor=black" alt="Open Smart Fishing Port repository"></a>
     </td>
   </tr>
   <tr>
