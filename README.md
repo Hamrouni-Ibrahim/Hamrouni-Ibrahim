@@ -80,6 +80,15 @@ Passionate about building software, exploring AI, and turning ideas into real-wo
       <a href="https://github.com/Hamrouni-Ibrahim/devpulse-pharmacie"><img src="https://img.shields.io/badge/OPEN_PROJECT-4ADE9A?style=for-the-badge&logo=github&logoColor=black" alt="Open DevPulse Pharmacie repository"></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-transconnect.svg" width="100%" alt="Pixel truck driving between two map pins">
+      <h3>07 / TransConnect</h3>
+      <p>A university project at ESPRIT: a platform connecting shippers with carriers, with a secured REST API.</p>
+      <p><code>Python</code> <code>Django</code> <code>REST API</code> <code>JWT</code></p>
+      <a href="https://github.com/Hamrouni-Ibrahim/workshop-django-26-27"><img src="https://img.shields.io/badge/OPEN_PROJECT-FF9F5A?style=for-the-badge&logo=github&logoColor=black" alt="Open TransConnect repository"></a>
+    </td>
+  </tr>
 </table>
 
 ## ✧ Currently Exploring // Next missions

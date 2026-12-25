@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="Pixel truck driving between two map pins">
+<style>
+.stars rect{animation:tw 2.4s ease-in-out infinite}.stars rect:nth-child(2n){animation-delay:-1.2s}
+.truck{animation:bob .8s ease-in-out infinite}.pin{animation:pin 2s ease-in-out infinite}.late{animation-delay:-1s}
+.road{stroke-dasharray:28 20;animation:flow .8s linear infinite}.route{stroke-dasharray:6 12;animation:flow 2s linear infinite}
+@keyframes tw{50%{opacity:.25}}@keyframes bob{50%{transform:translateY(-3px)}}@keyframes pin{50%{transform:translateY(-9px)}}@keyframes flow{to{stroke-dashoffset:96}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d25"/><stop offset="1" stop-color="#3a1f14"/></linearGradient></defs>
+<rect width="800" height="240" fill="url(#bg)"/><rect x="8" y="8" width="784" height="224" rx="10" fill="none" stroke="#ff9f5a" stroke-width="3"/>
+<g class="stars" fill="#f5efff"><rect x="80" y="54" width="4" height="4"/><rect x="220" y="80" width="5" height="5"/><rect x="398" y="38" width="4" height="4"/><rect x="590" y="50" width="5" height="5"/><rect x="730" y="66" width="4" height="4"/></g>
+<path class="route" d="M130 108Q400 30 670 108" fill="none" stroke="#f8c65a" stroke-width="4"/>
+<g shape-rendering="crispEdges">
+<g class="pin"><path fill="#52eaff" d="M112 96h36v36h-12v18h-12v-18h-12z"/><path fill="#090d25" d="M124 108h12v12h-12z"/></g>
+<g class="pin late"><path fill="#ff6fcf" d="M652 96h36v36h-12v18h-12v-18h-12z"/><path fill="#090d25" d="M664 108h12v12h-12z"/></g>
+<g class="truck"><rect x="298" y="112" width="132" height="66" fill="#8d78ff"/><rect x="318" y="128" width="28" height="30" fill="#f8c65a"/><rect x="358" y="128" width="28" height="30" fill="#f8c65a"/><path fill="#ff9f5a" d="M436 130h40l24 24v24h-64z"/><path fill="#c5f8ff" d="M446 138h26l14 16h-40z"/><path fill="#17152f" stroke="#a68aff" stroke-width="4" d="M320 172h30v24h-30zM448 172h30v24h-30z"/></g>
+</g>
+<path class="road" d="M20 208H780" stroke="#b9a1ff" stroke-width="4"/>
+<text x="34" y="31" fill="#ff9f5a" font-family="monospace" font-size="12" letter-spacing="3">SECTOR 07 // FREIGHT NETWORK</text>
+</svg>
